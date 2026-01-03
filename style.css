@@ -1,0 +1,11 @@
+
+:root {
+    --primary:#5E3BEE;
+}
+
+
+
+.btn-purple{
+    border: 1px solid var(--primary);
+    color: var(--primary);
+}
