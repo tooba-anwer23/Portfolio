@@ -1,88 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <link rel="stylesheet" href="boostrap.css" />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <!-- navbar start -->
-    <nav class="navbar navbar-expand-lg">
-      <div class="container-fluid px-5">
-        <a class="navbar-brand" href="#">
-          <img src="./images/Logo.svg" alt="logo"
-        /></a>
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarSupportedContent"
-          aria-controls="navbarSupportedContent"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div
-          class="collapse navbar-collapse justify-content-around "
-          id="navbarSupportedContent"
-        >
-          <ul class="navbar-nav mb-2 mb-lg-0">
-            <li class="nav-item">
-              <a class="nav-link active homeee" aria-current="page" href="#">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Portfolio</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="#"
-                >About me</a
-              >
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Testimonials</a>
-            </li>
-          </ul>
-          <button class="btn btn-purple" type="submit">Contact Me</button>
-        </div>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <link rel="stylesheet" href="boostrap.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- navbar start -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid px-5">
+      <a class="navbar-brand" href="#">
+        <img src="./images/Logo.svg" alt="logo" /></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-around " id="navbarSupportedContent">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active homeee" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Portfolio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">About me</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Testimonials</a>
+          </li>
+        </ul>
+        <button class="btn btn-purple" type="submit">Contact Me</button>
       </div>
-    </nav>
+    </div>
+  </nav>
 
-    <!-- navbar end -->
-    <script src="boostrap.js"></script>
+  <!-- navbar end -->
+  <script src="bootstrap.js"></script>
 
-    <!-- hero section start -->
-    <div class="container hero col-xxl-8 px-4 py-5">
-      <div class="row hero flex-lg-row-reverse align-items-center g-5 py-5">
-        <div class="col-10 col-sm-12 col-lg-6">
-          <img
-            src="./images/Group 11 1.png"
-            class="d-block mx-lg-auto img-fluid"
-            alt="Bootstrap Themes"
-            width="700"
-            height="500"
-            loading="lazy"
-          />
-        </div>
-        <div class="col-lg-6">
-          <h5>Hey, I am John</h5>
-          <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">
-            I create <span class="product">product design</span> and brand experience
-          </h1>
-          <p class="lead para">
+  <!-- hero section start -->
+  <div class="container hero col-xxl-8 px-4 py-5">
+    <div class="row hero flex-lg-row-reverse align-items-center g-5 py-5">
+      <div class="col-10 col-sm-12 col-lg-6">
+        <img src="./images/Group 11 1.png" class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes" width="700"
+          height="500" loading="lazy" />
+      </div>
+      <div class="col-lg-6">
+        <h5>Hey, I am John</h5>
+        <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">
+          I create <span class="product">product design</span> and brand experience
+        </h1>
+        <p class="lead para">
           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.
-          </p>
-          <div class="d-grid gap-2 d-md-flex justify-content-md-start">
-            <button type="button" class="btn btn-hero btn-lg px-4 me-md-2">
-              Get in touch
-            </button>
-          </div>
+        </p>
+        <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+          <button type="button" class="btn btn-hero btn-lg px-4 me-md-2">
+            Get in touch
+          </button>
         </div>
       </div>
     </div>
+  </div>
 
-    <!-- hero section end -->
-  </body>
+  <!-- hero section end -->
+
+  <!-- expertise start -->
+   <h4>My Skills</h4>
+   <H1>MY EXPERTISE</H1>
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-5 ">
+    <div class="col d-flex expertise  align-items-start"> 
+      <div class="image"> <img src="./images/product-chain 1 (1).png" alt="product"></div>
+      <div class="content">
+        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Strategy & Direction</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
+      </div>
+    </div>
+    <div class="col d-flex expertise align-items-start">
+     <div class="image"> <img src="./images/tag 1.png" alt="tag"></div>
+      <div class="content">
+        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Branding & Logo</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
+      </div>
+    </div>
+    <div class="col d-flex expertise align-items-start"> 
+       <div class="image"> <img src="./images/feather-pen 1.png" alt="feather"></div>
+      <div class="content">
+        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">UI & UX Design</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
+      </div>
+    </div>
+    <div class="col d-flex expertise align-items-start"> 
+      <div class="image"><img src="./images/feather-pen 1 (2).png" alt="feather 2"></div>
+      <div class="content">
+        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Webflow Development</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.</p>
+      </div>
+    </div>
+   
+    </div>
+    
+  
+   
+  </div>
+  <!-- expertise end -->
+
+</body>
+
 </html>

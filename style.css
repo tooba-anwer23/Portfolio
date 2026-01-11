@@ -18,11 +18,29 @@
     
 }
 .hero{
-    background-color: #F5FCFF !important;
+    background-color:  #F5FCFF !important;
 }
 .product{
     color: var(--primary);
 }
 .para{
     color: #1C1E53 !important;
+}
+.expertise{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-left: 62px;
+    background-color:#F5FCFF ;
+    border: 10px solid white;
+    height: 10%;
+    
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px !important;
+}
+.head{
+    padding-left: 20px;
 }
